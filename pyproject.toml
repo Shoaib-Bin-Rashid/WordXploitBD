@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wordxploitbd"
+version = "0.1.0"
+authors = [{ name = "Shoaib Bin Rashid (R3D_XplOiT)" }]
+description = "Customizable Bangladeshi wordlist generator for authorized security testing"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://github.com/Shoaib-Bin-Rashid/WordXploitBD"
+
+[tool.setuptools]
+py-modules = ["wordxploitbd"]

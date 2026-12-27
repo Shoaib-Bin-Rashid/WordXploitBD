@@ -11,6 +11,18 @@ WordXploitBD is a powerful, customizable Bangladeshi wordlist generator for red 
 -   📦 Ready for GitHub and real-world use
 ----------
 
+## ⚖️ Legal & authorized use
+
+WordXploitBD generates password candidate lists for **authorized** security work
+only: your own accounts, lab/CTF targets, or engagements where you have explicit
+written permission to test. Using it to guess, crack, or access accounts or
+systems you do not own or are not authorized to test is illegal and is not
+supported. The example names and sample outputs in this repository are
+illustrative patterns, not real credentials. You are responsible for how you use
+the tool.
+
+----------
+
 ## 🛠️ Features
 
 -   **Smart, Extreme, and Super Extreme modes**  for single target.
@@ -61,7 +73,7 @@ python wordxploitbd.py --mode extreme --target mridul
 #### **Single Target (Super Extreme Mode)**
 
 ```
-python wordxploitbd.py --mode superextream --target oly
+python wordxploitbd.py --mode superextreme --target oly
 ```
 
 ➡️  _Super extreme (huge) wordlist for "oly" (output:  `oly_super_extreme.txt`)_
@@ -144,7 +156,7 @@ mridul123
 | --- | --- | --- |
 | `python wordxploitbd.py --mode smart --target shoaib` | Smart wordlist for "shoaib" | `shoaib_smart.txt` |
 | `python wordxploitbd.py --mode extreme --target arittro` | Extreme wordlist for "arittro" | `arittro_extreme.txt` |
-| `python wordxploitbd.py --mode superextream --target oly` | Super extreme wordlist for "oly" | `oly_super_extreme.txt` |
+| `python wordxploitbd.py --mode superextreme --target oly` | Super extreme wordlist for "oly" | `oly_super_extreme.txt` |
 | `python wordxploitbd.py --mode batch --batchfile names.txt --wordlistmode smart` | Smart wordlists for all names in file | `batch_Xploit.txt` |
 | `python wordxploitbd.py --mode batch --batchfile names.txt --wordlistmode extreme` | Extreme wordlists for all names in file | `batch_Xploit.txt` |
 
